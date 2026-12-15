@@ -1,0 +1,83 @@
+MIT License
+
+Copyright (c) 2026-2027 Wenjie Wang, Wenbo Zhang, Yunzhi Zhuge, Ping Hu, Dong Wang, and Lu Zhang (Aero3R Authors)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+Third-Party Notices & Attributions
+===============================================================================
+
+The MIT License above applies to original Aero3R code, including:
+  - algos/geo_visibility_context.py
+  - algos/descriptor_cache.py
+  - algos/backbone_sources.py
+  - algos/extended_backbones.py
+  - algos/model_path.py
+  - algos/scenes.py
+  - algos/logger.py
+  - algos/pipeline_stage_timing.py
+  - eval/
+  - scripts/
+  - run.sh
+
+1. Adapted Third-Party Code Included in This Repository
+-------------------------------------------------------
+
+- MERG3R (Cheng et al., https://github.com/LeoChengKX/MERG3R)
+  License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+  https://creativecommons.org/licenses/by-nc/4.0/
+  Adapted files:
+    - main.py
+    - algos/alignment.py
+    - algos/sequence.py
+    - algos/sim3utils.py
+    - algos/geometry.py
+    - algos/tracking.py
+    - algos/bundle_adjustment.py
+    - algos/utils.py
+  Modifications: Adapted for Aero3R's geo-visibility context loading,
+  overlap-weighted MST assembly, multi-GPU inference, and confidence-weighted
+  Huber IRLS Sim(3) alignment.
+
+- VGGT (Meta Platforms, Inc. and affiliates, https://github.com/facebookresearch/vggt)
+  License: VGGT License (see https://github.com/facebookresearch/vggt/blob/main/LICENSE.txt)
+  Adapted files:
+    - algos/reconstruction_io.py
+  Modifications: Adapted camera pose encoding and depth-to-point-map
+  unprojection utilities.
+
+2. External Backbones, Pretrained Checkpoints, and Datasets
+-----------------------------------------------------------
+
+This repository does not redistribute upstream geometry backbone source trees,
+pretrained model weights (e.g., DINOv3, VGGT-Omega, VGGT, Pi3/Pi3X,
+MapAnything, Depth Anything 3), optional bundle-adjustment packages, or
+benchmark datasets (GauUscene, UrbanScene3D, Mega-NeRF, UseGeo). Users who
+download and use those components remain subject to their respective upstream
+licenses.
+
+3. Research-Only Notice
+-----------------------
+
+Because the default end-to-end pipeline incorporates noncommercial research
+components (MERG3R-adapted utilities under CC BY-NC 4.0 and the default
+VGGT-Omega backbone under the FAIR Noncommercial Research License), the
+complete Aero3R pipeline is intended for noncommercial academic and research
+use only.

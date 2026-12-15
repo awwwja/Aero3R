@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments
+.env
+/.venv
+/aero3r/
+venv/
+env/
+
+# Model weights, backbones, and caches (keep directory READMEs tracked)
+cache/
+weights/
+/checkpoints/*
+!/checkpoints/README.md
+/models/*
+!/models/README.md
+/metadata/*
+!/metadata/README.md
+/external/
+/model/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Generated reconstruction outputs
+outputs/
+results/
+*.ply
+*.pcd
+*.las
+*.laz
+
+# Generated feature/cache arrays
+*.npy
+*.npz
+*.pkl
+
+# Large/raw media and datasets
+data/
+datasets/
+*.mp4
+*.mov
+*.avi
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Keep source assets tracked
+!assets/
+!assets/**
+
+# Local credentials, editor state and build products
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.tmp
+.DS_Store
+.vscode/
+.idea/
+build/
+dist/
+*.egg-info/
