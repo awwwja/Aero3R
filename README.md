@@ -57,7 +57,7 @@ Other supported backbones (`vggt`, `pi3`, `pi3x`, `mapanything`, `da3`) use the 
 Aero3R is evaluated on 13 public UAV scenes across three benchmarks:
 
 - **GauUscene (7 scenes):** `lfls`, `sziit`, `cuhk_lower`, `cuhk_upper`, `hav`, `smbu`, `sztu` — [Project Page](https://saliteta.github.io/CUHKSZ_SMBU/)
-- **UrbanScene3D (3 scenes):** `sciart`, `campus`, `residence` — raw photos from [UrbanScene3D](https://vcc.tech/UrbanScene3D) ([GitHub](https://github.com/Linxius/UrbanScene3D)) and PixSfM poses (`<scene>-pixsfm/`) from [Mega-NeRF](https://github.com/cmusatyalab/mega-nerf)
+- **UrbanScene3D (3 scenes):** `sciart`, `campus`, `residence` — raw photos from [UrbanScene3D](https://github.com/Linxius/UrbanScene3D) and PixSfM poses (`<scene>-pixsfm/`) from [Mega-NeRF](https://github.com/cmusatyalab/mega-nerf)
 - **UseGeo (3 scenes):** `usegeo1`, `usegeo2`, `usegeo3` — [Project Page](https://usegeo.fbk.eu/home) / [GitHub](https://github.com/3DOM-FBK/UseGeo)
 
 Organize the downloaded datasets under `<DATA_ROOT>` (kept read-only; defaults to `./data`):
