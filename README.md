@@ -35,10 +35,6 @@
 
 **Aero3R** is a training-free, model-agnostic framework for reliable large-scale UAV 3D reconstruction from hundreds to thousands of geotagged aerial images. It couples **DINOv3-VLAD** visual affinity with **adaptive geographic gating** to form bounded local contexts (`≤ 123` base frames + `≤ 25` shared anchors) via Louvain community detection, reconstructs each context with a frozen geometry foundation model (default: **VGGT-Ω**), and assembles them globally via confidence-weighted Huber IRLS **Sim(3)** along an overlap-weighted MST—without requiring global bundle adjustment.
 
-<p align="center">
-  <img src="assets/framework.png" alt="Aero3R Framework" width="98%">
-</p>
-
 ## Installation
 
 ### Environment
@@ -253,7 +249,7 @@ BibTeX will be added upon arXiv / proceedings release.
 
 ## Acknowledgements
 
-We thank the authors of [VGGT-Ω](https://github.com/facebookresearch/vggt-omega), [VGGT](https://github.com/facebookresearch/vggt), [DINOv3](https://github.com/facebookresearch/dinov3), [MERG3R](https://github.com/LeoChengKX/MERG3R), [Pi3 / Pi3X](https://github.com/yyfz/Pi3), [MapAnything](https://github.com/facebookresearch/map-anything), and [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3) for making their code and pretrained models publicly available, as well as the creators of the GauUscene, UrbanScene3D, Mega-NeRF, and UseGeo datasets.
+We thank the authors of [VGGT-Ω](https://github.com/facebookresearch/vggt-omega), [MERG3R](https://github.com/LeoChengKX/MERG3R), [VGGT](https://github.com/facebookresearch/vggt), [DINOv3](https://github.com/facebookresearch/dinov3), [Pi3 / Pi3X](https://github.com/yyfz/Pi3), [MapAnything](https://github.com/facebookresearch/map-anything), and [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3) for making their code and pretrained models publicly available, as well as the creators of the GauUscene, UrbanScene3D, Mega-NeRF, and UseGeo datasets.
 
 ## License
 
