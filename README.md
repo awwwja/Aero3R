@@ -3,7 +3,7 @@
 <a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/aero3r-logo-dark.svg">
-    <img src="assets/aero3r-logo.svg" alt="Aero3R" height="52">
+    <img src="assets/aero3r-logo.svg" alt="Aero3R" width="340">
   </picture>
 </a>
 
