@@ -1,29 +1,48 @@
 <div align="center">
-<h1>Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction</h1>
 
+<a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aero3r-logo-dark.svg">
+    <img src="assets/aero3r-logo.svg" alt="Aero3R" height="52">
+  </picture>
+</a>
+
+<h3>Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction</h3>
+
+<a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project_Page-aero3r.github.io-0284c7" alt="Project Page"></a>
 <a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-Coming_Soon-blue" alt="Paper"></a>
 <a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b" alt="arXiv"></a>
-<a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project_Page-Coming_Soon-green" alt="Project Page"></a>
 
 <p>
-  Wenjie Wang<sup>1</sup>,
-  Wenbo Zhang<sup>1</sup>,
+  Wenjie Wang<sup>1*</sup>,
+  Wenbo Zhang<sup>1*</sup>,
   Yunzhi Zhuge<sup>1</sup>,
   Ping Hu<sup>2</sup>,
   Dong Wang<sup>1</sup>,
-  Lu Zhang<sup>1</sup>
+  Lu Zhang<sup>1†</sup>
 </p>
 
-<strong><sup>1</sup>Dalian University of Technology</strong>; <strong><sup>2</sup>VinUniversity</strong>
+<strong><sup>1</sup>Dalian University of Technology</strong> &nbsp;·&nbsp; <strong><sup>2</sup>VinUniversity</strong><br>
+<sub><sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author &nbsp;&nbsp; <strong>AAAI 2027</strong></sub>
+
+<br><br>
+<a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer">
+  <img src="assets/teaser.png" alt="Aero3R Teaser" width="96%">
+</a>
 </div>
 
 ## Updates
 
-- **[Dec 15, 2026]** Code released for **Aero3R** (AAAI 2027). Paper (arXiv) and project page coming soon.
+- **[Dec 16, 2026]** Project page is live at [**aero3r.github.io**](https://aero3r.github.io) with an interactive 3D showcase, 13-scene qualitative comparisons, and overview video.
+- **[Dec 15, 2026]** Code released for **Aero3R** (AAAI 2027). Paper (arXiv) coming soon.
 
 ## Overview
 
 **Aero3R** is a training-free, model-agnostic framework for reliable large-scale UAV 3D reconstruction from hundreds to thousands of geotagged aerial images. It couples **DINOv3-VLAD** visual affinity with **adaptive geographic gating** to form bounded local contexts (`≤ 123` base frames + `≤ 25` shared anchors) via Louvain community detection, reconstructs each context with a frozen geometry foundation model (default: **VGGT-Ω**), and assembles them globally via confidence-weighted Huber IRLS **Sim(3)** along an overlap-weighted MST—without requiring global bundle adjustment.
+
+<p align="center">
+  <img src="assets/framework.png" alt="Aero3R Framework" width="98%">
+</p>
 
 ## Installation
 

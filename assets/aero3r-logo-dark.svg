@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 56" fill="none">
+  <defs>
+    <linearGradient id="aeroWingDark" x1="6" y1="8" x2="46" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="aeroPlaneDark" x1="10" y1="32" x2="42" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="brandAeroDark" x1="62" y1="10" x2="146" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,4)">
+    <path d="M24 27L41 35.5L24 44L7 35.5L24 27Z" fill="url(#aeroPlaneDark)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M13 35.5L24 30L35 35.5" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.2 2.4"/>
+    <path d="M24 4L42 32H34.2L24 15.8L13.8 32H6L24 4Z" fill="url(#aeroWingDark)"/>
+    <path d="M17.2 27.2L24 23.6L30.8 27.2L24 31L17.2 27.2Z" fill="#0d1117"/>
+    <circle cx="24" cy="27.2" r="3.1" fill="#fb923c"/>
+  </g>
+  <text x="62" y="39" font-family="'Space Grotesk','Inter','Helvetica Neue',Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="-1.2" fill="#f8fafc"><tspan fill="url(#brandAeroDark)">Aero</tspan>3R</text>
+</svg>
