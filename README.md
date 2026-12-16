@@ -24,11 +24,6 @@
 
 <strong><sup>1</sup>Dalian University of Technology</strong> &nbsp;·&nbsp; <strong><sup>2</sup>VinUniversity</strong><br>
 <sub><sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author &nbsp;&nbsp; <strong>AAAI 2027</strong></sub>
-
-<br><br>
-<a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer">
-  <img src="assets/teaser.png" alt="Aero3R Teaser" width="96%">
-</a>
 </div>
 
 ## Updates
