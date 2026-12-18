@@ -10,7 +10,7 @@
 <h3>Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction</h3>
 
 <a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project_Page-aero3r.github.io-0284c7" alt="Project Page"></a>
-<a href="https://arxiv.org/pdf/2612.28162" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-PDF-green" alt="Paper"></a>
+<a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-Coming_Soon-green" alt="Paper"></a>
 <a href="https://arxiv.org/abs/2612.28162" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/arXiv-2612.28162-b31b1b" alt="arXiv"></a>
 
 <p>
