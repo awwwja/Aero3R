@@ -10,8 +10,8 @@
 <h3>Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction</h3>
 
 <a href="https://aero3r.github.io" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project_Page-aero3r.github.io-0284c7" alt="Project Page"></a>
-<a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-Coming_Soon-green" alt="Paper"></a>
-<a href="https://github.com/awwwja/Aero3R" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b" alt="arXiv"></a>
+<a href="https://arxiv.org/pdf/2612.28162" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Paper-PDF-green" alt="Paper"></a>
+<a href="https://arxiv.org/abs/2612.28162" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/arXiv-2612.28162-b31b1b" alt="arXiv"></a>
 
 <p>
   Wenjie Wang<sup>1*</sup>,
@@ -28,8 +28,9 @@
 
 ## Updates
 
+- **[Dec 18, 2026]** Paper is now available on [arXiv (2612.28162)](https://arxiv.org/abs/2612.28162).
 - **[Dec 16, 2026]** Project page is live at [**aero3r.github.io**](https://aero3r.github.io) with an interactive 3D showcase, 13-scene qualitative comparisons, and overview video.
-- **[Dec 15, 2026]** Code released for **Aero3R** (AAAI 2027). Paper (arXiv) coming soon.
+- **[Dec 15, 2026]** Code released for **Aero3R** (AAAI 2027).
 
 ## Overview
 
@@ -245,7 +246,19 @@ Aero3R/
 
 ## Citation
 
-BibTeX will be added upon arXiv / proceedings release.
+If you find Aero3R useful in your research, please consider citing:
+
+```bibtex
+@misc{wang2026aero3rgeovisibilityawarecontextconstruction,
+      title={Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction},
+      author={Wenjie Wang and Wenbo Zhang and Yunzhi Zhuge and Ping Hu and Dong Wang and Lu Zhang},
+      year={2026},
+      eprint={2612.28162},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.28162},
+}
+```
 
 ## Acknowledgements
 
