@@ -14,7 +14,7 @@
 <a href="https://arxiv.org/abs/2612.28162" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/arXiv-2612.28162-b31b1b" alt="arXiv"></a>
 
 <p>
-  Wenjie Wang<sup>1*</sup>,
+  <a href="https://awwwja.github.io" target="_blank" rel="noopener noreferrer">Wenjie Wang</a><sup>1*</sup>,
   Wenbo Zhang<sup>1*</sup>,
   Yunzhi Zhuge<sup>1</sup>,
   Ping Hu<sup>2</sup>,
